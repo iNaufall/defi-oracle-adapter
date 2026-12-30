@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use these results or tools, please cite them as below."
-title: "Bug Bounty Intelligence: published measurements and tools"
+message: "If you use these tools or dataset, please cite this repository as below. Initial upstream research artifacts originated from holistis/bug-bounty-intelligence-mcp (MIT)."
+title: "Solidity Security Pattern MCP (defi-oracle-adapter)"
 type: software
 authors:
-  - alias: "holistis"
-    website: "https://github.com/holistis"
-repository-code: "https://github.com/holistis/bug-bounty-intelligence-mcp"
-url: "https://tokenizen.nl"
+  - alias: "iNaufall"
+    website: "https://github.com/iNaufall"
+repository-code: "https://github.com/iNaufall/defi-oracle-adapter"
+url: "https://github.com/iNaufall/defi-oracle-adapter"
 license: MIT
