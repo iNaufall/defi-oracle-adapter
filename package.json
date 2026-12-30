@@ -29,7 +29,7 @@
     "x402",
     "bug-bounty"
   ],
-  "author": "Baxter3664",
+  "author": "iNaufall",
   "license": "MIT",
   "scripts": {
     "test": "node test/smoke.mjs && node test/x402-challenge.test.mjs && node --test test/x402-transport.test.mjs test/mutations.test.mjs"
