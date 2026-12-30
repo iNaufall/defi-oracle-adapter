@@ -1,6 +1,6 @@
 # The Publication Rule for Scan Results
 
-Version 1, 30 October 2026. By Abdellah Ouadoudi (github.com/iNaufall).
+Version 1, 30 October 2026. By Naufal (github.com/iNaufall).
 
 A rule for what we publish about our own measurements of the scan, and how fast. It exists so that you see every run, the bad ones included, and not only the runs we would have picked. The number of a run is counted under the [Two-Judge Strict Rule](MEASUREMENT-RULE-two-judge-strict.md).
 
