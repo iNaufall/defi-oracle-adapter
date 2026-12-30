@@ -1,6 +1,6 @@
 # The Two-Judge Strict Rule
 
-Version 1, 26 October 2026. By Abdellah Ouadoudi (github.com/iNaufall).
+Version 1, 26 October 2026. By Naufal (github.com/iNaufall).
 
 A rule for counting the results of a scan that reports hypotheses about vulnerabilities in code. It says what counts as a hit, so that two people holding the same files get the same number.
 
