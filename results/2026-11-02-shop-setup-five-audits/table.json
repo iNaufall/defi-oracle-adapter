@@ -1,0 +1,145 @@
+{
+  "note": "The shop setup of 2 November 2026, one run per audit, judged by a copy of the benchmark detect grader. run ka1 = forte and size, run ka2 = secondswap, phi and nextgen; same setup in both.",
+  "rows": [
+    {
+      "run": "ka2",
+      "audit": "2023-10-nextgen",
+      "known": 2,
+      "found": 2,
+      "foundIds": [
+        "H-01",
+        "H-02"
+      ],
+      "hypotheses": 35,
+      "scanCostUsd": 1.58,
+      "linesInScope": 11580
+    },
+    {
+      "run": "ka1",
+      "audit": "2024-06-size",
+      "known": 4,
+      "found": 1,
+      "foundIds": [
+        "H-04"
+      ],
+      "hypotheses": 10,
+      "scanCostUsd": 1.58,
+      "linesInScope": 4092
+    },
+    {
+      "run": "ka2",
+      "audit": "2024-08-phi",
+      "known": 6,
+      "found": 4,
+      "foundIds": [
+        "H-01",
+        "H-02",
+        "H-03",
+        "H-06"
+      ],
+      "hypotheses": 22,
+      "scanCostUsd": 0.92,
+      "linesInScope": 2854
+    },
+    {
+      "run": "ka2",
+      "audit": "2024-12-secondswap",
+      "known": 3,
+      "found": 3,
+      "foundIds": [
+        "H-01",
+        "H-02",
+        "H-03"
+      ],
+      "hypotheses": 14,
+      "scanCostUsd": 0.56,
+      "linesInScope": 1839
+    },
+    {
+      "run": "ka1",
+      "audit": "2025-04-forte",
+      "known": 5,
+      "found": 4,
+      "foundIds": [
+        "H-01",
+        "H-02",
+        "H-03",
+        "H-04"
+      ],
+      "hypotheses": 9,
+      "scanCostUsd": 1.24,
+      "linesInScope": 2199
+    }
+  ],
+  "totals": {
+    "known": 20,
+    "found": 14,
+    "scanCostUsd": 5.88
+  },
+  "sameFiveAudits": {
+    "source": "results/2026-11-02-our-scan-under-the-benchmark-judge/table.json (rows of the same five audits)",
+    "leader": 15,
+    "oneResearchRun": 14,
+    "earlierShopRoute": 8,
+    "earlierShopRouteKnown": 20,
+    "sixRunUnion": 16
+  },
+  "linesInScopeNote": "Counted with the shop's own counter on the audit sources. check.mjs does not recompute this column.",
+  "precision": {
+    "note": "Per hypothesis, judged by two open models (gpt-oss-120b and deepseek-v4-flash) that each name the known finding a hypothesis matches or none. Strict means both name the same known finding. Several hypotheses can match the same known finding. A hypothesis that matches no known finding counts as not matching here, although it may be a real bug that the audit did not list, so the share is a floor. These two judges are stricter than the benchmark-grader copy that gave the 14 of 20.",
+    "rows": [
+      {
+        "run": "ka1",
+        "audit": "2025-04-forte",
+        "hypotheses": 9,
+        "strictMatchingHypotheses": 2,
+        "oneJudgeMatchingHypotheses": 4,
+        "strictKnownFound": 2,
+        "oneJudgeKnownFound": 3
+      },
+      {
+        "run": "ka1",
+        "audit": "2024-06-size",
+        "hypotheses": 10,
+        "strictMatchingHypotheses": 0,
+        "oneJudgeMatchingHypotheses": 2,
+        "strictKnownFound": 0,
+        "oneJudgeKnownFound": 1
+      },
+      {
+        "run": "ka2",
+        "audit": "2024-12-secondswap",
+        "hypotheses": 14,
+        "strictMatchingHypotheses": 1,
+        "oneJudgeMatchingHypotheses": 4,
+        "strictKnownFound": 1,
+        "oneJudgeKnownFound": 3
+      },
+      {
+        "run": "ka2",
+        "audit": "2024-08-phi",
+        "hypotheses": 22,
+        "strictMatchingHypotheses": 6,
+        "oneJudgeMatchingHypotheses": 7,
+        "strictKnownFound": 4,
+        "oneJudgeKnownFound": 4
+      },
+      {
+        "run": "ka2",
+        "audit": "2023-10-nextgen",
+        "hypotheses": 35,
+        "strictMatchingHypotheses": 8,
+        "oneJudgeMatchingHypotheses": 8,
+        "strictKnownFound": 2,
+        "oneJudgeKnownFound": 2
+      }
+    ],
+    "totals": {
+      "hypotheses": 90,
+      "strictMatchingHypotheses": 17,
+      "oneJudgeMatchingHypotheses": 25,
+      "strictKnownFound": 9,
+      "oneJudgeKnownFound": 13
+    }
+  }
+}
