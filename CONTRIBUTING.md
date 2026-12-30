@@ -34,4 +34,4 @@ If you find an error in a published number, open an issue. We correct it in publ
 
 The scan engine, its prompts, models and settings. What we publish is the evidence you need to check the result.
 
-Cite as: tokenizen (github.com/Baxter3664).
+Cite as: tokenizen (github.com/iNaufall).

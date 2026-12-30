@@ -5,7 +5,7 @@
 Please report security problems privately and not in a public issue.
 
 Use GitHub private vulnerability reporting for this repository:
-https://github.com/Baxter3664/defi-oracle-adapter/security/advisories/new
+https://github.com/iNaufall/defi-oracle-adapter/security/advisories/new
 
 Say what you found, which version or commit you tested, and how to reproduce it. A proof of concept helps but is not required.
 

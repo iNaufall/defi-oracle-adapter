@@ -53,4 +53,4 @@ What this covers: the arithmetic and the consistency of the files. It does not c
 
 It recomputes every count in table.json from the verdict files and checks the hashes in SHA256SUMS. No network and no key needed.
 
-Cite as: tokenizen (github.com/Baxter3664), results/2026-11-02-our-scan-under-the-benchmark-judge in Baxter3664/defi-oracle-adapter, 2 November 2026.
+Cite as: tokenizen (github.com/iNaufall), results/2026-11-02-our-scan-under-the-benchmark-judge in iNaufall/defi-oracle-adapter, 2 November 2026.

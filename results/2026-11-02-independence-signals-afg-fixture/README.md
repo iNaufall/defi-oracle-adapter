@@ -28,7 +28,7 @@ To recount, no network and no key:
 
 The output should equal signals-2026-11-01.json in this folder. If a number does not match, please say so in issue 41 of this repository and I will correct it and keep the old text visible.
 
-Cite as: tokenizen (github.com/Baxter3664), results/2026-11-02-independence-signals-afg-fixture in Baxter3664/defi-oracle-adapter, 2 November 2026.
+Cite as: tokenizen (github.com/iNaufall), results/2026-11-02-independence-signals-afg-fixture in iNaufall/defi-oracle-adapter, 2 November 2026.
 
 ## Recomputed by someone else
 

@@ -107,7 +107,7 @@ dependency at all. Download it, or copy it into your own tool's rule set. CC0 li
 however you want, credit optional.
 
 ```bash
-curl -sO https://raw.githubusercontent.com/Baxter3664/defi-oracle-adapter/main/vulnerability-acceptance-rates.json
+curl -sO https://raw.githubusercontent.com/iNaufall/defi-oracle-adapter/main/vulnerability-acceptance-rates.json
 ```
 
 If you're building a local-first / offline security scanner and the paid `scan_contract` tool
@@ -115,13 +115,13 @@ below isn't a fit for your project's architecture, this file might still be usef
 
 ## Just want pattern search, nothing paid? Use 3ilm-mcp instead
 
-[3ilm-mcp](https://github.com/Baxter3664/3ilm-mcp) is a smaller, free-only MCP server built from
+[3ilm-mcp](https://github.com/iNaufall/3ilm-mcp) is a smaller, free-only MCP server built from
 the same verified dataset. It has no paid tier at all, just pattern search
 (`search_vulnerabilities`, `get_pattern_details`, `list_patterns`). Use this repo
 (bug-bounty-intelligence-mcp) if you also want the paid `scan_contract` scan; use
 3ilm-mcp if you only ever wanted the free lookup tools and prefer the lighter package.
 
-Two more tools in the same Al-Mizaan toolkit, for the rest of the workflow: [al-mizaan-judge](https://github.com/Baxter3664/al-mizaan-judge) is a local CLI that pressure-tests a candidate finding through the same 7-gate framework before you submit it, and [DeFi Signal API](https://github.com/Baxter3664/defi-signal-api) exposes the same vuln-search/bug-intel routes as a pay-per-call HTTP API for anyone who wants this outside MCP.
+Two more tools in the same Al-Mizaan toolkit, for the rest of the workflow: [al-mizaan-judge](https://github.com/iNaufall/al-mizaan-judge) is a local CLI that pressure-tests a candidate finding through the same 7-gate framework before you submit it, and [DeFi Signal API](https://github.com/iNaufall/defi-signal-api) exposes the same vuln-search/bug-intel routes as a pay-per-call HTTP API for anyone who wants this outside MCP.
 
 ## Benchmark: vs Slither
 

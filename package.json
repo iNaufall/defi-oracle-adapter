@@ -16,9 +16,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Baxter3664/defi-oracle-adapter.git"
+    "url": "git+https://github.com/iNaufall/defi-oracle-adapter.git"
   },
-  "homepage": "https://github.com/Baxter3664/defi-oracle-adapter#readme",
+  "homepage": "https://github.com/iNaufall/defi-oracle-adapter#readme",
   "keywords": [
     "mcp",
     "smart-contract",

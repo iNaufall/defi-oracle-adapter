@@ -83,4 +83,4 @@ Three ways, from cheap to thorough:
 
 If a number does not match, please say so in issue 41 of this repository and we will correct it and keep the old text visible.
 
-Cite as: tokenizen (github.com/Baxter3664), results/2026-11-02-injected-bugs-test in Baxter3664/defi-oracle-adapter, 2 November 2026.
+Cite as: tokenizen (github.com/iNaufall), results/2026-11-02-injected-bugs-test in iNaufall/defi-oracle-adapter, 2 November 2026.

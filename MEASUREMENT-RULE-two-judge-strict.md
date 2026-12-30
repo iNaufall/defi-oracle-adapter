@@ -1,6 +1,6 @@
 # The Two-Judge Strict Rule
 
-Version 1, 26 October 2026. By Abdellah Ouadoudi (github.com/Baxter3664).
+Version 1, 26 October 2026. By Abdellah Ouadoudi (github.com/iNaufall).
 
 A rule for counting the results of a scan that reports hypotheses about vulnerabilities in code. It says what counts as a hit, so that two people holding the same files get the same number.
 
@@ -17,7 +17,7 @@ A rule for counting the results of a scan that reports hypotheses about vulnerab
 
 ## Using the name
 
-Anyone may report a result as "Two-Judge Strict Rule" if all eight items hold. A result that departs from an item must say which one. Cite as: Ouadoudi, A. (Baxter3664). The Two-Judge Strict Rule, version 1. https://github.com/Baxter3664/defi-oracle-adapter/blob/main/MEASUREMENT-RULE-two-judge-strict.md
+Anyone may report a result as "Two-Judge Strict Rule" if all eight items hold. A result that departs from an item must say which one. Cite as: Ouadoudi, A. (iNaufall). The Two-Judge Strict Rule, version 1. https://github.com/iNaufall/defi-oracle-adapter/blob/main/MEASUREMENT-RULE-two-judge-strict.md
 
 ## What the rule does not do
 

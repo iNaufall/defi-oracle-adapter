@@ -94,4 +94,4 @@ Per audit and per finding: table.json, and verdicts/ with the judge's reasoning 
 
 It recomputes every count in table.json from the verdict files and checks the hashes in SHA256SUMS. No network and no key needed. If a number does not match, please say so in issue 41 of this repository and we will correct it and keep the old text visible.
 
-Cite as: tokenizen (github.com/Baxter3664), results/2026-11-02-shop-setup-five-audits in Baxter3664/defi-oracle-adapter, 2 November 2026.
+Cite as: tokenizen (github.com/iNaufall), results/2026-11-02-shop-setup-five-audits in iNaufall/defi-oracle-adapter, 2 November 2026.

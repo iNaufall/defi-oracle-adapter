@@ -1,6 +1,6 @@
 # Results of tokenizen
 
-Cite as: tokenizen (github.com/Baxter3664), results/ in Baxter3664/defi-oracle-adapter, and the folder name and date of the result you use.
+Cite as: tokenizen (github.com/iNaufall), results/ in iNaufall/defi-oracle-adapter, and the folder name and date of the result you use.
 
 Everything in these folders is open: the verdicts, the tables, the hashes and a script that recomputes the numbers. Anyone may recount, reuse or link it. If you use a number, please name where it came from and which folder, so the next reader can recount it too. If a number does not match when you recount it, say so in an issue and we will correct it and keep the old text visible (see ERRATA.md in the root of this repository).
 
@@ -41,7 +41,7 @@ In the open-judge runs a judge names the known finding it matches by its id. Our
 
 ### Ranges if the voided answers are counted
 
-Tom Smart recounted the five older folders on 4 November 2026 and posted the ranges in [issue 41](https://github.com/Baxter3664/defi-oracle-adapter/issues/41#issuecomment-6625747399). They are his recount. A command of ours has not reproduced them yet, so open check 1 below stays open. His words, with the figures unchanged:
+Tom Smart recounted the five older folders on 4 November 2026 and posted the ranges in [issue 41](https://github.com/iNaufall/defi-oracle-adapter/issues/41#issuecomment-6625747399). They are his recount. A command of ours has not reproduced them yet, so open check 1 below stays open. His words, with the figures unchanged:
 
 > Strict known: h1 1 to 2, H 4 to 10 of 85; A, G, V31cap, lab unchanged. Strict hypotheses: h1 1 to 2 of 39, A 11 to 14 of 88, G 6 to 8 of 90, H 6 to 24 of 60 (layeredge: 30/30 answers voided). One judge: h1 3 to 5, A 7 to 10, V31cap 9 to 10, lab-2 29 to 35. H agreement 59/60 could be 39.
 >
@@ -57,7 +57,7 @@ Which folder holds which runs (taken from the README of each folder, so the lett
 | 2026-10-26-evmbench | evmbench |
 | 2026-10-31-lab-sealed | lab |
 
-A command of ours now gives its own range for three of the five, computed from the raw judge files already in this repository (`res-*.json`), no new judge calls: `node bench/hertel-oudere-mappen.mjs` in Baxter3664/defi-oracle-adapter. Its lower bound is the published rule unchanged (a voided answer counts as no match); its upper bound gives the benefit of the doubt only when exactly one of the two judges was voided and the other named a real known finding (two voided answers are not rescued, for the same reason two voided answers are not agreement). This is our own method, not a reproduction of Tom Smart's, and the two sets of numbers are not expected to match:
+A command of ours now gives its own range for three of the five, computed from the raw judge files already in this repository (`res-*.json`), no new judge calls: `node bench/hertel-oudere-mappen.mjs` in iNaufall/defi-oracle-adapter. Its lower bound is the published rule unchanged (a voided answer counts as no match); its upper bound gives the benefit of the doubt only when exactly one of the two judges was voided and the other named a real known finding (two voided answers are not rescued, for the same reason two voided answers are not agreement). This is our own method, not a reproduction of Tom Smart's, and the two sets of numbers are not expected to match:
 
 | Folder | Hypotheses | Voided | Strict, lower bound | Strict, upper bound |
 |---|---|---|---|---|
